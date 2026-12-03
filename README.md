@@ -2,6 +2,13 @@
 
 Code for the University of Bath EE52036 group report (Nikky Shahidi and Caleb Toh, 2026). It compares an artificial neural network (ANN), support vector regression (SVR) and a random forest (RF) on the UCI Concrete Compressive Strength dataset.
 
+## Results (test set, 155 samples)
+| Model | R² | RMSE (MPa) | MAE (MPa) |
+|---|---|---|---|
+| Random forest (300 trees) | 0.913 | 4.78 | 3.37 |
+| ANN (MLP, two hidden layers of 64) | 0.903 | 5.04 | 3.54 |
+| SVR (RBF kernel) | 0.864 | 5.98 | 3.88 |
+
 ## Files
 | File | Content |
 |---|---|
